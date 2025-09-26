@@ -1,0 +1,44 @@
+.wallet-page {
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 10px;
+  text-align: center;
+}
+
+.wallet-page h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.wallet-page h3 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-top: 16px;
+  margin-bottom: 8px;
+  text-align:left;
+}
+
+.wallet-page input {
+  padding: 8px;
+  width: 150px;
+  margin-right: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.wallet-page button {
+  padding: 8px 16px;
+  border: none;
+  background-color: #007bff;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.2s ease;
+}
+
+.wallet-page button:hover {
+  background-color: #0056b3;
+}

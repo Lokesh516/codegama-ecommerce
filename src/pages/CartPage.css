@@ -1,0 +1,21 @@
+.cart-page {
+  max-width: 100%;
+  margin: 20px auto;
+  padding: 10px;
+}
+
+.cart-page h2 {
+  font-size: 18px;
+  font-weight: 600;
+  padding: 8px 0;
+  margin-bottom: 10px;
+}
+
+.cart-page h3 {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 8px 0;
+  margin-top: 12px;
+  border-top: 1px solid #ccc;
+  text-align: right;
+}

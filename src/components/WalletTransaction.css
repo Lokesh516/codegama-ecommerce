@@ -1,0 +1,14 @@
+.wallet-transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 8px;
+  border-bottom: 1px solid #ccc;
+  background-color: #f9f9f9;
+  font-size: 14px;
+  color: #333;
+}
+
+.wallet-transaction span {
+  margin: 0;
+}
